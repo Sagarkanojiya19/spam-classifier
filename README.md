@@ -19,24 +19,6 @@ A machine learning-powered web application that classifies SMS messages as spam 
 - **Pandas**: Data manipulation
 - **Joblib**: Model serialization
 
-## Installation
-
-1. Clone the repository
-2. Install required dependencies:
-   ```bash
-   pip install -r requirements.txt
-   ```
-
-3. Train the model by running the Jupyter notebook:
-   ```bash
-   jupyter notebook Sms_Spam_Classifier.ipynb
-   ```
-
-4. Launch the web application:
-   ```bash
-   streamlit run app.py
-   ```
-
 ## Usage
 
 1. Open the web application in your browser
